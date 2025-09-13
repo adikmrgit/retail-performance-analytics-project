@@ -28,7 +28,7 @@ Before creating the dashboard, the dataset was cleaned and enriched using SQL:
   - `Profit = Total_Sale – Cost_of_Sale`  
 - **Running Totals**: Created a cumulative `Running_Total_Sales` metric using a window function  
 
-📷 Example SQL workspace:  
+📷 SQL workspace:  
 
 ![SQL Data Prep](/Images/sql-data-prep.png)
 
